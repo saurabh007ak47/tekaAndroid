@@ -1,0 +1,9 @@
+{
+	"appId": "com.meratheka.app",
+	"appName": "MeraTheka",
+	"webDir": "public",
+	"server": {
+		"url": "https://app.meratheka.com",
+		"cleartext": false
+	}
+}
